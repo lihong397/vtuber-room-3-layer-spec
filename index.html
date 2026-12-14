@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VTuber Room 3-Layer Spec — OBS &amp; VTube Studio Transparent Desk Guide | VtuSnap</title>
+  <meta name="description" content="Open 3-layer VTuber background specification for OBS Studio and VTube Studio (Order 0 / Order +1), free 1920x1080 room + 32-bit transparent desk PNG samples, and direct link to VtuSnap." />
+  <style>
+    :root { --bg: #0f1422; --card: #171e31; --text: #eef2ff; --muted: #a3b1d1; --accent: #f05a28; --border: #283350; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 80px; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 14px; }
+    h2 { font-size: 1.35rem; margin: 36px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p, li { color: var(--muted); }
+    a { color: #ff865c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero-cta { display: inline-block; margin-top: 14px; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 10px; font-weight: 700; }
+    .hero-cta:hover { text-decoration: none; opacity: 0.92; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .card img { width: 100%; height: auto; border-radius: 8px; display: block; margin-bottom: 10px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; }
+    .badge { background: #1e2740; border: 1px solid var(--border); color: #dbe5ff; font-size: 0.82rem; padding: 5px 10px; border-radius: 999px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.94rem; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: #1a2238; color: var(--text); }
+    td { color: var(--muted); }
+    code { background: #202a45; color: #ffd4c4; padding: 2px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>VTuber Room 3-Layer Spec (OBS Studio &amp; VTube Studio)</h1>
+    <p>An open technical guide and free downloadable sample set for <strong>3-layer 2.5D VTuber stream rooms</strong> — sandwiching any 2D VTuber or PNGTuber avatar naturally between a 16:9 anime room background (<code>01_room_background_16x9.png</code>) and a matching 32-bit transparent PNG desk &amp; mic overlay (<code>02_desk_foreground_transparent_rgba.png</code>).</p>
+    <div class="badges">
+      <span class="badge">No Sign-Up · No Watermark</span>
+      <span class="badge">No Attribution Required</span>
+      <span class="badge">Monetized Twitch &amp; YouTube OK</span>
+      <span class="badge">1920×1080 – 2752×1536 PNG + 32-Bit RGBA</span>
+    </div>
+    <a class="hero-cta" href="https://2dvtubermaker.com/vtuber-background">Open All 6 Free 2K Packs &amp; AI Room Maker on VtuSnap →</a>
+
+    <h2>1. OBS Studio 3-Layer Source Order</h2>
+    <table>
+      <thead><tr><th>OBS Order</th><th>Source Type</th><th>File / Layer</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 (Top)</strong></td><td>Image Source</td><td><code>02_desk_foreground_transparent_rgba.png</code></td><td>32-bit transparent PNG desk, boom mic &amp; props</td></tr>
+        <tr><td><strong>2 (Middle)</strong></td><td>Game Capture / Window Capture</td><td>Your 2D VTuber or PNGTuber Avatar</td><td>Enable <em>Allow Transparency</em> in Game Capture</td></tr>
+        <tr><td><strong>3 (Bottom)</strong></td><td>Image Source</td><td><code>01_room_background_16x9.png</code></td><td>Full 16:9 anime room interior background</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. VTube Studio (<code>Item Order</code>) Setup</h2>
+    <table>
+      <thead><tr><th>Asset</th><th>VTube Studio Folder</th><th>Layer / Item Order</th><th>Pin Mode</th></tr></thead>
+      <tbody>
+        <tr><td>Room Background (<code>01_room_background_16x9.png</code>)</td><td><code>StreamingAssets/Backgrounds/</code></td><td>Background Picker (behind model)</td><td>N/A</td></tr>
+        <tr><td>Your 2D VTuber Model</td><td>Loaded VTS Model</td><td>Default <strong><code>Order 0</code></strong></td><td>N/A</td></tr>
+        <tr><td>Transparent Desk (<code>02_desk_foreground_transparent_rgba.png</code>)</td><td><code>StreamingAssets/Items/</code></td><td>Load as Item → set <strong><code>Order +1</code></strong></td><td>Leave <strong>Unpinned</strong> so desk stays grounded</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Free Sample 2-Layer PNG Pairs</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="samples/preview-cyber-neon.png" alt="Cyber Neon 3-layer VTuber room preview" width="1280" height="720" />
+        <strong>Cyber Neon Gaming Room</strong>
+        <p><a href="samples/01_cyber_neon_room_16x9.png" download>Download Room PNG (1920×1080)</a> · <a href="samples/01_cyber_neon_desk_rgba.png" download>Download Transparent Desk RGBA</a></p>
+      </div>
+      <div class="card">
+        <img src="samples/preview-lofi-cafe.png" alt="Rainy Lo-Fi Cafe 3-layer VTuber room preview" width="1280" height="720" />
+        <strong>Rainy Lo-Fi Cafe</strong>
+        <p><a href="samples/05_lofi_cafe_room_16x9.png" download>Download Room PNG (1920×1080)</a> · <a href="samples/05_lofi_cafe_desk_rgba.png" download>Download Transparent Desk RGBA</a></p>
+      </div>
+    </div>
+
+    <h2>4. Full 6-Pack Library &amp; AI Matched Room + Transparent Desk Generator</h2>
+    <p><strong>VtuSnap</strong> (<a href="https://2dvtubermaker.com/vtuber-background">2dvtubermaker.com/vtuber-background</a>) provides all 6 free 2K VTuber room + transparent desk packs with instant browser try-on (webcam face tracking + mic lip-sync + F-key OBS fullscreen), plus a dedicated AI VTuber Background Maker that generates a coordinated room background and matching 32-bit transparent foreground desk PNG in one click (12–30 credits, 1K/2K).</p>
+  </main>
+</body>
+</html>
