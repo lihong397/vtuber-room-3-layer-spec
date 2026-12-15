@@ -2,8 +2,8 @@
 
 Open technical reference and free sample PNG pairs for **3-layer 2.5D VTuber stream rooms**: placing your 2D VTuber or PNGTuber avatar naturally **between** a 16:9 anime room background (`z-far`) and a matching 32-bit transparent PNG foreground desk/microphone overlay (`z-near`).
 
-- **Interactive 2.5D Preview & All 6 Free 2K Packs (No Sign-Up)**: https://2dvtubermaker.com/vtuber-background
-- **AI Customizer (Matched 2K Room + 32-Bit RGBA Desk PNG in 1 Click)**: https://2dvtubermaker.com/vtuber-background
+- **Interactive 2.5D Preview & All 6 Free 2K Packs (No Sign-Up)**: https://2dvtubermaker.com/vtuber-background?utm_source=github.com
+- **AI Customizer (Matched 2K Room + 32-Bit RGBA Desk PNG in 1 Click)**: https://2dvtubermaker.com/vtuber-background?utm_source=github.com
 - **Live Reference Page (GitHub Pages)**: https://lihong397.github.io/vtuber-room-3-layer-spec/
 
 ![Cyber Neon 3-Layer VTuber Room Example](samples/preview-cyber-neon.png)
@@ -44,7 +44,7 @@ Most flat backgrounds leave your avatar floating awkwardly in front of the wall.
 
 Download all **6 free matched room + transparent desk packs** (Cyber Neon, Cozy Pastel Bedroom, Arcane Witch Study, Sakura Tatami Studio, Rainy Lo-Fi Cafe, Starlight Observatory), test your own avatar live behind any desk with webcam/mic tracking, or generate custom matched room + transparent RGBA desk sets with AI (12–30 credits, 1K/2K):
 
-👉 **https://2dvtubermaker.com/vtuber-background**
+👉 **https://2dvtubermaker.com/vtuber-background?utm_source=github.com**
 
 ## License
 
